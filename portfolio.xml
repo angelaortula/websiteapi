@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<portfolio>
+    <header>
+        <name>Angela Mae Ortula</name>
+        <logo>Angela Mae Ortula</logo>
+        <menu>
+            <item>Home</item>
+            <item>About</item>
+            <item>Services</item>
+            <item>Projects</item>
+            <item>Contact</item>
+        </menu>
+    </header>
+
+    <home>
+        <greeting>Hi, It's Angela Mae</greeting>
+        <title>Web Developer</title>
+        <description>Passionate about creating responsive, user-friendly digital experiences.</description>
+        <social>
+            <github>#</github>
+            <linkedin>#</linkedin>
+            <instagram>#</instagram>
+            <twitter>#</twitter>
+        </social>
+        <actions>
+            <hire>#</hire>
+            <contact>#contact</contact>
+        </actions>
+        <image>profile.jpg</image>
+    </home>
+
+    <about>
+        <bio>
+            Hello! I'm Angela Mae Ortula, an aspiring web developer and BS Information Technology student.
+            I enjoy creating simple, creative, and responsive websites using HTML, CSS, and JavaScript.
+            My goal is to continuously improve my skills in web design and software development while
+            building innovative and user-friendly digital solutions.
+        </bio>
+        <personalDetails>
+            <fullName>Angela Mae B. Ortula</fullName>
+            <birthday>August 28, 2004</birthday>
+            <age>21 years old</age>
+            <address>Bangkal, City of Malolos, Bulacan</address>
+            <email>ortulaangela03@gmail.com</email>
+            <phone>09657894124</phone>
+        </personalDetails>
+        <schoolBackground>
+            <college>
+                <name>La Consolacion University Philippines</name>
+                <degree>BS Information Technology</degree>
+                <years>2022-2025</years>
+            </college>
+            <seniorHigh>
+                <school>Malolos Marine Fishery School and Laboratory</school>
+                <strand>HUMSS</strand>
+                <years>2020-2021</years>
+            </seniorHigh>
+            <juniorHigh>
+                <school>Malolos Marine Fishery School and Laboratory</school>
+                <years>2016-2019</years>
+            </juniorHigh>
+            <elementary>
+                <school>Bangkal Elementary School</school>
+                <years>2010-2015</years>
+            </elementary>
+        </schoolBackground>
+    </about>
+
+    <services>
+        <service>
+            <name>UI / UX Design</name>
+            <description>Designing intuitive interfaces with a focus on user experience and visual appeal.</description>
+        </service>
+        <service>
+            <name>Godot Development</name>
+            <description>Creating and managing 2D/3D applications and games using Godot Engine.</description>
+        </service>
+        <service>
+            <name>Web Development</name>
+            <description>I build responsive and user-friendly websites using modern web technologies.</description>
+        </service>
+    </services>
+
+    <projects>
+        <project>
+            <name>Portfolio Website</name>
+            <description>A personal portfolio website showcasing my skills, services, and projects.</description>
+            <image>logo1.png</image>
+        </project>
+        <project>
+            <name>Godot Game Development</name>
+            <description>A 2D platformer game developed in Godot Engine with custom scripts and level design.</description>
+            <image>logo2.jpg</image>
+        </project>
+        <project>
+            <name>Smart Queue Management System</name>
+            <description>A QR-code based queuing system designed to improve barangay service efficiency.</description>
+            <image>logo3.jpg</image>
+        </project>
+    </projects>
+
+    <contact>
+        <emailjsServiceId>hFAvjrAcJXfC-Nu8u</emailjsServiceId>
+        <form>
+            <input type="text" id="name" placeholder="Full Name" />
+            <input type="email" id="email" placeholder="Email" />
+            <input type="text" id="subject" placeholder="Subject" />
+            <textarea id="message" placeholder="Your Message"></textarea>
+        </form>
+    </contact>
+
+    <footer>
+        <social>
+            <github>#</github>
+            <linkedin>#</linkedin>
+            <instagram>#</instagram>
+            <twitter>#</twitter>
+        </social>
+        <links>
+            <link>FAQ</link>
+            <link>Services</link>
+            <link>About Me</link>
+            <link>Projects</link>
+            <link>Contact</link>
+        </links>
+    </footer>
+</portfolio>
